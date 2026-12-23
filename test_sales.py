@@ -11,3 +11,8 @@ def test_negative_values():
 def test_summarize_region():
   data=[{"region":"South", "units": 2, "price": 50.0}]
   assert summarize_region(data) == {"South": 100.0}
+
+from sales_processor import apply_discount
+
+def test_apply_discount():
+  assert apply_discount(200.0, 10.0) == 180.0
