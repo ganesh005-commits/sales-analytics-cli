@@ -7,6 +7,6 @@ def summarize_region(records: list[dict]) -> dict:
   summary = {}
   for row in records:
     region=row.get("region","unknown")
-    total=calculate_total(row["units"], row["price"]
+    total = calculate_total(row["units"], row["price"])
     summary[region]= round(summary.get(region, 0.0) + total, 2)
     return summary
